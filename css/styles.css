@@ -1,0 +1,168 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ESTILOS GENERALES */
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  background-color: #f3e7d3;   /* fondo tipo papel */
+  color: #4a3b2a;              /* texto en marrón suave */
+  padding: 1.5rem;
+}
+
+/* HEADER */
+
+header {
+  margin-bottom: 2rem;
+}
+
+.logo-contenedor {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.logo-cubica {
+  display: block;
+  max-width: 120px;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.08em;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+/* NAVEGACIÓN */
+
+/* .nav-lista li {
+  display: inline-block;
+  margin-right: 1rem;
+} */
+
+
+.nav-lista a {
+  text-decoration: none;
+  color: #6b4a2f;
+  font-weight: 500;
+}
+
+.nav-lista a:hover {
+  text-decoration: underline;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+  max-width: 900px;
+}
+
+.presentacion {
+  margin-bottom: 1.5rem;
+}
+
+.presentacion p {
+  font-size: 1rem;
+}
+
+/* SECCIÓN PREGUNTAS */
+
+.preguntas {
+  margin-bottom: 1.5rem;
+}
+
+.preguntas h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.preguntas ul {
+  margin-left: 1.5rem;
+}
+
+.preguntas li {
+  margin-bottom: 0.25rem;
+}
+
+/* LLAMADO A LA ACCIÓN */
+
+.cta {
+  margin-bottom: 2rem;
+}
+
+.cta p {
+  margin-bottom: 0.5rem;
+}
+
+/* ENLACE TIPO BOTÓN */
+
+.boton-ir {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background-color: #6b4a2f;
+  color: #f3e7d3;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.boton-ir:hover {
+  background-color: #4a3b2a;
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #6b4a2f;
+}
+
+/* ===== PREENTREGA 2: mejoras de layout (Flex + Responsive) ===== */
+
+/* NAV en Flex (reemplaza inline-block) */
+.nav-lista{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-lista li{
+  display: block;
+  margin-right: 0;
+}
+
+/* Responsive básico */
+@media (max-width: 768px){
+  body{
+    padding: 16px;
+  }
+
+  main{
+    padding: 16px;
+  }
+
+  .logo-cubica{
+    width: 40px;
+    height: auto;
+  }
+
+  h1{
+    font-size: 2rem;
+  }
+
+  .subtitulo{
+    font-size: 1rem;
+  }
+}

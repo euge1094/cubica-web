@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cúbica • Contacto</title>
+
+  <!-- Framework (Bootstrap) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Tu CSS -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-contenedor">
+      <img src="../img/logo-cubica.png" alt="Logo de Cúbica" class="logo-cubica">
+      <h1>CÚBICA</h1>
+      <h2 class="subtitulo">Laboratorio de Contenidos en Ciencia, Salud y Ambiente</h2>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <ul class="nav-lista">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="./miembros.html">Miembros</a></li>
+        <li><a href="./equipos.html">Equipos</a></li>
+        <li><a href="./proyectos.html">Proyectos</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <section class="presentacion">
+      <h2>Contacto</h2>
+      <p>
+        Si querés ponerte en contacto con el laboratorio, proponer un proyecto
+        o realizar una consulta, completá el siguiente formulario.
+      </p>
+    </section>
+
+    <section>
+      <form>
+        <div>
+          <label for="nombre">Nombre</label><br>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <br>
+
+        <div>
+          <label for="email">Correo electrónico</label><br>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <br>
+
+        <div>
+          <label for="motivo">Motivo del contacto</label><br>
+          <select id="motivo" name="motivo">
+            <option value="consulta">Consulta</option>
+            <option value="proyecto">Propuesta de proyecto</option>
+            <option value="colaboracion">Colaboración</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <br>
+
+        <div>
+          <label for="mensaje">Mensaje</label><br>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+
+        <br>
+
+        <button type="submit" class="boton-ir">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Cúbica — Sitio en construcción</p>
+  </footer>
+
+  <!-- Framework JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
